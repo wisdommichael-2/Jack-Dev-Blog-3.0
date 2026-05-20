@@ -1,0 +1,95 @@
+
+.menuitem {
+  color: white;
+  display: inline-block;
+  margin: 10px;
+  padding-left: 10px;
+  font-size: larger;
+  width: 20%;
+}
+body {
+  width: 90%; 
+  margin: auto;
+  padding: 20px;
+  border: 2px solid #ccc;  
+  font-family: 'Times New Roman', Times, serif;
+  background-image: url('../Images/images.webpg.jpg');
+  background-size: fit;
+}
+header {
+background-color: #99e7f8;
+text-align: center;
+padding: 10px;
+margin-bottom: 20px;
+}
+main {
+background-color: #add8e6;
+padding: 20px;
+margin-bottom: 20px;
+}
+
+footer {
+background-color: #f4f4f4;
+text-align: center;
+padding: 10px;
+}
+aside {
+background-color: #adada6;
+padding: 20px;
+font-family: 'arial', sans-serif;
+}
+h1 {
+  color: rgb(62, 53, 0)
+}
+.abmyselftitle {
+  color: rgb(62, 53, 0);
+  font-family: 'Times New Roman', Times, serif;
+}
+.myself {
+  color: rgb(62, 53, 0);
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+}
+img {
+  display: block;
+  margin: auto;
+  width: 100%;
+  height: 50%;
+  border-radius: 25px;
+}
+a:hover {
+  color: rgb(30, 33, 249);
+  font-weight: bold;
+}
+.contact-form {
+  max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+}
+.contact-form label {
+    margin-top: 10px;
+    display: block;
+    color: #333;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.submit-button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-left: 137px;
+}
+.submit-button:hover {
+    background-color: #45a049;
+}
